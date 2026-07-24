@@ -1,0 +1,39 @@
+name: Extract TEE Blobs
+
+on:
+  workflow_dispatch:
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Free Disk Space
+        uses: jlumbroso/free-disk-space@main
+        with:
+          tool-cache: true
+          android: true
+          dotnet: true
+          haskell: true
+          large-packages: true
+          docker-images: true
+          swap-storage: true
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y simg2img lz4 python3-requests python3-pycryptodome
+          
+      - name: Make samloader executable
+        run: chmod +x lib/samloader
+
+      - name: Run extraction script
+        run: sudo python3 main.py
+
+      - name: Upload TEE zips
+        uses: actions/upload-artifact@v4
+        with:
+          name: tee-blobs
+          path: /tmp/tee_*.zip
