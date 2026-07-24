@@ -9,8 +9,8 @@ def main():
         {"model": "SM-A336E", "region": "XXV", "version": "A336EDXSEFYH2/A336EOLMEFYH2/A336EDXSEFYH2/A336EDXSEFYH2"},
         {"model": "SM-A336B", "region": "BTB", "version": "A336BXXSEFYH2/A336BOXMEFYH2/A336BXXSEFYH2/A336BXXSEFYH2"},
         {"model": "SM-A336M", "region": "ZTA", "version": "A336MUBSEFYH2/A336MOWOEFYH2/A336MUBSEFYH2/A336MUBSEFYH2"},
-        {"model": "SM-A3360", "region": "TGY", "version": "A3360ZHSEFYH2/A3360ZZHEFYH2/A3360ZHSEFYH2/A3360ZHSEFYH2"},
-        {"model": "SM-A336N", "region": "KTC", "version": "A336NKSSBFYH1/A336NOKRBFYH1/A336NKSSBFYH1/A336NKSSBFYH1"},
+        {"model": "SM-A3360", "region": "TGY", "version": "A3360ZHSEFYH2/A3360TGYEFYH2/A3360ZHSEFYH2/A3360ZHSEFYH2"},
+        {"model": "SM-A336N", "region": "KTC", "version": "A336NKSSBFYH1/A336NOKRBFYH1/A336NKOSBFYH1/A336NKSSBFYH1"},
     ]
     
     for v in variants:
