@@ -26,6 +26,9 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y f2fs-tools android-sdk-libsparse-utils lz4 python3-requests python3-pycryptodome
           
+      - name: Load F2FS module
+        run: sudo modprobe f2fs
+          
       - name: Make samloader executable
         run: chmod +x lib/samloader
 
