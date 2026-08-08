@@ -233,8 +233,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/a33x/proprietary/vendor/tee/SM-A336N/driver/00000000-0000-0000-0000-564c544b4456:$(TARGET_COPY_OUT_VENDOR)/tee/SM-A336N/driver/00000000-0000-0000-0000-564c544b4456 \
     vendor/samsung/a33x/proprietary/vendor/tee/SM-A336N/ffffffff-0000-0000-0000-000000000030:$(TARGET_COPY_OUT_VENDOR)/tee/SM-A336N/ffffffff-0000-0000-0000-000000000030 \
     vendor/samsung/a33x/proprietary/vendor/tee/SM-A336N/tui/resolution_common/ID00000100:$(TARGET_COPY_OUT_VENDOR)/tee/SM-A336N/tui/resolution_common/ID00000100 \
-    vendor/samsung/a33x/proprietary/vendor_ramdisk/firmware/ft3519_a33x.bin:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/firmware/ft3519_a33x.bin \
-    vendor/samsung/a33x/proprietary/vendor_ramdisk/firmware/gt9895_a33x.bin:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/firmware/gt9895_a33x.bin
 
 PRODUCT_PACKAGES += \
     camera.s5e8825 \

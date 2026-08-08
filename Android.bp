@@ -351,3 +351,17 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
+prebuilt_firmware {
+    name: "ft3519_a33x_firmware",
+    src: "proprietary/vendor_ramdisk/firmware/ft3519_a33x.bin",
+    filename: "ft3519_a33x.bin",
+    vendor_ramdisk: true,
+}
+
+prebuilt_firmware {
+    name: "gt9895_a33x_firmware",
+    src: "proprietary/vendor_ramdisk/firmware/gt9895_a33x.bin",
+    filename: "gt9895_a33x.bin",
+    vendor_ramdisk: true,
+}
